@@ -1,42 +1,55 @@
+<div align="center">
+
 # eco-warehouse-inventory-planner
 
-A reorder quantity calculator using demand, lead time, and safety stock.
+**ECO-SYS | Warehouse Inventory Planner Project**
 
-## What this project does
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-warehouse-inventory-planner/blob/main/LICENSE)
+[![Technology: Go](https://img.shields.io/badge/Technology-Go-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-warehouse-inventory-planner)
 
-A Go starter that calculates a basic reorder quantity from explicit inventory inputs. It does not connect to warehouse systems or forecast demand.
+</div>
 
-## What you will find
+---
 
-- A small, typed domain library implementing the core behavior.
-- A runnable command-line example with no external service dependency.
-- Focused tests for supported behavior and invalid inputs.
-- CI checks and short design/development notes.
+## Overview
 
-## Requirements
+**eco-warehouse-inventory-planner** is the ECO-SYS project for independent software components and developer workflows. It is maintained as
+an independent repository, with its own source, project identity, and release
+history. This README describes this repository specifically; it does not
+replace its project or claim features that are not implemented here.
 
-- Go 1.25 or newer.
+## Project layout
 
-## Run the example
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE - the license terms applying to this repository.
+
+## Development
+
+The primary implementation technology is **Go**.
 
 ```powershell
-go run ./cmd/demo
-```
-
-## Validate changes
-
-```powershell
-gofmt -w .
-go vet ./...
 go test ./...
-go build ./...
 ```
 
-## Boundaries
+Run the project-specific CI workflow before publishing changes. Add required
+credentials only through the host's secret manager; do not commit secrets.
 
-This repository is a working starter, not a production-ready platform. The README and [architecture notes](docs/architecture.md) describe what is intentionally out of scope. No license is granted by this repository unless one is added separately.
+## ECO-SYS integration
 
-## Documentation
+This project is maintained as part of the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem).
 
-- [Architecture](docs/architecture.md)
-- [Development](docs/development.md)
+## License
+
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-warehouse-inventory-planner/blob/main/LICENSE).
+See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+for related projects and shared tooling.
+
+---
+
+<div align="center">
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-warehouse-inventory-planner) | [README](https://github.com/simoouahbiGHALINOA/eco-warehouse-inventory-planner#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-warehouse-inventory-planner/blob/main/LICENSE)
+
+</div>
