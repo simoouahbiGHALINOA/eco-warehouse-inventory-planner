@@ -55,13 +55,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 🧭 📅 🧰 🍯 🦋 Warehouse Inventory Planner
+## 🌿 Warehouse Inventory Planner
 
-**About:** Go reorder quantity calculator using demand and lead time
+**About 🧭:** Go reorder quantity calculator using demand 📅 and lead time | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-warehouse-inventory-planner/](https://simoouahbighalinoa.github.io/eco-warehouse-inventory-planner/)
+🧰 **Website:** [https://simoouahbighalinoa.github.io/eco-warehouse-inventory-planner/](https://simoouahbighalinoa.github.io/eco-warehouse-inventory-planner/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🍯:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦋 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
