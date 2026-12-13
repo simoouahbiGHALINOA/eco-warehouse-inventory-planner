@@ -53,3 +53,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-warehouse-inventory-planner) | [README](https://github.com/simoouahbiGHALINOA/eco-warehouse-inventory-planner#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-warehouse-inventory-planner/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Warehouse Inventory Planner** - Go reorder quantity calculator using demand and lead time
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-warehouse-inventory-planner/](https://simoouahbighalinoa.github.io/eco-warehouse-inventory-planner/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
